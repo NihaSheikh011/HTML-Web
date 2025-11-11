@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box {
+    width: 400px;
+    height: 400px;
+    background: yellow;
+    border: 2px solid orangered;
+    display: grid;
+    justify-items: center;
+    align-items: center;
+    transition: transform 1s ease;
+    margin: 100px;
+    }
+
+.fa-play {
+    color: black;
+    font-size: 120px;
+}
+
+.fa-pause{
+    color: black;
+    font-size: 120px;
+}
+
+.fa-play {
+      display: block;
+    }
+.fa-pause {
+      display: none;
+    }
+
+#play:checked ~ .box .fa-play {
+      display: none;
+    }
+#play:checked ~ .box .fa-pause {
+      display: block;
+    }
+#play:checked ~ .box {
+      transform: rotate(360deg);
+    }
+
+#play {
+      display: none;
+    }

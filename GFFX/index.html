@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GFX</title>
+
+    <!-- CSS Styles -->  
+   
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/media qurey.css">
+    <link rel="stylesheet" href=https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://adjaeg.github.io/fntaw_personal/css/all.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cinzel:400,700,900&display=swap" rel="stylesheet">
+   
+
+</head>
+<body>
+  <!-- Header Start -->
+    <header class="header-section">
+      <div class="ht-options">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 col-md-8">
+            <div class="ht-widget">
+              <ul>
+                <li><i class="fa-solid fa-cloud-sun"></i> <span>19<sup>c</sup></span>Karachi</li>
+                <li><i class="fa-solid fa-calendar-days"></i> Nov 07, 2025</li>
+                <li class="signup-switch signup-open"><i class="fa fa-sign-out"></i> Login / Sign up
+                </li>
+              </ul>
+              </div>
+              </div>
+        <div class="col-lg-6 col-md-4">
+            <div class="ht-social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+      </div>
+    </header>
+
+    <!-- Side Nav Start-->
+<body class="group-5">
+<filter class="uniformDark"></filter>
+
+  <div id="mainNav">
+    <nav id="navItself">
+      <section class="userInfo">
+
+        <button id="userLinksBtn" class="iconButton">
+          <i class="fa-solid fa-bars"></i>
+          <span class="linkText">Navigation</span>
+        </button>
+        <button id="switchAccountBtn" class="iconButton">
+          <i class="fa-solid fa-arrows-repeat"></i>
+          <span class="linkText">Switch Accounts</span>
+        </button>
+
+        <div class="loggedIn">
+          <a href="#" class="viewingUser"></a>
+        </div>
+        <div class="notLoggedIn viewingUser" style="display: none;">
+          Guest
+        </div>
+      </section>
+      <section class="userLinks">
+        <a href="#" class="guestLink" style="display: none;">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span class="linkText">Log In</span>
+        </a>
+        <a href="#" class="guestLink" style="display: none;">
+          <i class="fa-solid fa-user-plus"></i>
+          <span class="linkText">Register</span>
+        </a>
+
+        <a href="#" class="memberLink">
+          <i class="fa-solid fa-gear"></i>
+          <span class="linkText">Account Settings</span>
+        </a>
+        <a href="#" class="memberLink new-0">
+          <i class="fa-solid fa-envelope"></i>
+          <span class="linkText"><b>0</b> Messages</span>
+          <span class="alertBubble"></span>
+        </a>
+        <a href="#" class="memberLink new-0">
+          <i class="fa-solid fa-bell"></i>
+          <span class="linkText"><b>0</b> Alerts</span>
+          <span class="alertBubble"></span>
+        </a>
+      </section>
+
+    </nav>
+  </div>
+
+  <div id="userLinksPopup" class="popup hidden">
+    <div class="popupContainer">
+      <div class="memberPopup">
+        <section class="linkIMG">
+          <img src="./Images/2 (4).jpg">
+        </section>
+        <section class="linkGroup">
+          <strong>Informative</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Guidebook</b> <span>member handbook</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Maintenance</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Reservations</b> <span>reserve a face</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Moderation</b> <span>character and threads</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Redemption</b> <span>awards and points</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Utilities</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Templates</b> <span>optional use</span></span>
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Points Store</b> <span>inventory management</span></span>
+          </a>
+        </section>
+      </div>
+      <div class="guestPopup" style="display: none;">
+        <section class="linkIMG">
+          <img src="https://s14.gifyu.com/images/bssns.webp">
+        </section>
+        <section class="linkGroup">
+          <strong>Getting Started</strong>
+          <a href="#">
+            <i class="fa-solid fa-book-sparkles"></i>
+            <span><b>New User's Guide</b> <span>getting started</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Guidelines</b> <span>rules and regulations</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-box-open"></i>
+            <span><b>Premise</b> <span>the unfolding story</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-tree-city"></i>
+            <span><b>Setting</b> <span>home, sweet, home</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-people-group"></i>
+            <span><b>Membergroups</b> <span>character origins</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Character Creation</strong>
+          <a href="#">
+            <i class="fa-solid fa-list-ul"></i>
+            <span><b>Claims</b> <span>taken</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-user-magnifying-glass"></i>
+            <span><b>Classifieds</b> <span>most wanted</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <span><b>Subplots</b> <span>and their canon roles</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-folder"></i>
+            <span><b>Directory</b> <span>accepted characters</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>External</strong>
+          <a href="#">
+            <i class="fa-brands fa-discord"></i>
+            <span><b>Discord</b> <span>join our server</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-discord"></i>
+            <span><b>Credits</b> <span>glowing accolades</span></span>
+          </a>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div id="switchAccountPopup" class="popup hidden">
+    <div class="popupContainer">
+      <div class="switchContainer">
+        <section class="linkGroup">
+          <a href="#">
+            <i class="fa-solid fa-file-user"></i>
+            <span><b>Upload new avatar</b> <span> dimensions: 300x500</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Purchase character slot</b> <span>from our points store</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Log Out</b> <span>see you later!</span></span>
+          </a>
+        </section>
+        <section class="linkIMG">
+          <img src="./Images/101.png">
+        </section>
+        <section class="loggedInChar">
+          <div class="loggedInUser">
+            Logged in as <b>Billie Rourke</b>
+          </div>
+          <div class="accounts">
+            <a href="#"><img src="./Images/3 (2).jpg"></a>
+            <a href="#"><img src="./Images/1 (3).jpg"></a>
+            <a href="#"><img src="./Images/1 (4).jpg"></a>
+            <a href="#"><img src="./Images/1 (5).jpg"></a>
+            <a href="#"><img src="./Images/2 (1).jpg"></a>
+            <a href="#"><img src="./Images/2.jpg"></a>
+          </div>
+          <section class="linkGroup">
+            <a href="#">
+              <i class="fa-solid fa-file-user"></i>
+              <span><b>Edit subaccounts</b> <span> add or remove characters</span></span>
+            </a>
+          </section>
+        </section>
+
+      </div>
+    </div>
+  </div>
+   <!-- Side Nav End-->
+
+<!-- Main Nav Start -->
+  <header id="desktopHeader">
+    <div class="nav-options">
+    <div class="container">
+      <div class="nav-search search-switch">
+        <i class="fa fa-search"></i>
+      </div>
+      <div class="nav-menu">
+        <ul>
+        <li class="active"><a href="./index.html"><span>Home</span></a></li>
+        <li class="mega-menu"><a href="#"><span>Platform <i class="fa fa-angle-down"></i></span></a>
+          <div class="megamenu-wrapper">
+            <ul class="mw-nav">
+              <li><a href="#"><span>Playstation</span></a></li>
+              <li><a href="#"><span>Windows</span></a></li>
+              <li><a href="#"><span>Mobile</span></a></li>
+              <li><a href="#"><span>Xbox</span></a></li>
+            </ul>
+    <div class="mw-post">
+      <div class="mw-post-item">
+        <div class="mw-pic">
+          <img src="Images/mm-1.jpg" alt="">
+        </div>
+    <div class="mw-text">
+      <h6><a href="#">A Monster Prom poster got hijacked for a Papa Roach concert...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+          <li><i class="fa fa-comment-o"></i> 12</li>
+        </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-2.jpg" alt="">
+      </div>
+    <div class="mw-text">
+      <h6><a href="#">A new Borderlands 3 trailer introduces Moze and her...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> May 15, 2015</li>
+          <li><i class="fa fa-comment-o"></i> 20</li>
+        </ul>
+      </div>
+      </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-3.jpg" alt="">
+      </div>
+    <div class="mw-text">
+    <h6><a href="#">Teamfight Tactics is in chaos after today's patch...</a></h6>
+      <ul>
+        <li><i class="fa fa-clock-o"></i> Dec 06, 2021</li>
+        <li><i class="fa fa-comment-o"></i> 34</li>
+      </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-4.jpg" alt="">
+      </div>
+    <div class="mw-text">
+      <h6><a href="#">Borderlands 2 dev explains why there's mysterious boxes...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Feb 28, 2019</li>
+          <li><i class="fa fa-comment-o"></i> 60</li>
+        </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-5.jpg" alt="">
+    </div>
+    <div class="mw-text">
+      <h6><a href="#">Capcom asks select fans to test new Resident Evil game</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Nov 19, 2017</li>
+          <li><i class="fa fa-comment-o"></i> 55</li>
+        </ul>
+    </div>
+  </div>
+</div>
+</div>
+</li>
+  <li>
+    <a href="#"><span>Pages <i class="fa fa-angle-down"></i></span></a>
+    <ul class="dropdown">
+      <li><a href="./categories-list.html">Categories</a></li>
+      <li><a href="./typography.html">Typography</a></li>
+      <li><a href="./details-post-default.html">Post default</a></li>
+      <li><a href="./details-post-gallery.html">Post gallery</a></li>
+      <li><a href="./details-post-review.html">Post review</a></li>
+      <li><a href="./contact.html">Contact</a></li>
+    </ul>
+  </li>
+  <li><a href="#"><span>News </span></a></li>
+  <li><a href="#"><span>Reviews </span></a></li>
+  <li><a href="#"><span>Contact </span></a></li>
+  </ul>
+  </div>
+</div>
+</div>
+  </header>
+  <!-- Main Nav End -->
+  
+      <!-- Sign Up Section Start -->
+    <div class="signup-section">
+        <div class="signup-close"><i class="fa fa-close"></i></div>
+        <div class="signup-text">
+            <div class="container">
+                <div class="signup-title">
+                    <h2>Sign up</h2>
+                    <p>Fill out the form below to recieve a free and confidential</p>
+                </div>
+                <form action="#" class="signup-form">
+                    <div class="sf-input-list">
+                        <input type="text" class="input-value" placeholder="User Name*">
+                        <input type="text" class="input-value" placeholder="Password">
+                        <input type="text" class="input-value" placeholder="Confirm Password">
+                        <input type="text" class="input-value" placeholder="Email Address">
+                        <input type="text" class="input-value" placeholder="Full Name">
+                    </div>
+                    <div class="radio-check">
+                        <label for="rc-agree">I agree with the term & conditions
+                            <input type="checkbox" id="rc-agree">
+                            <span class="checkbox"></span>
+                        </label>
+                    </div>
+                    <button type="submit"><span>REGISTER NOW</span></button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- Sign Up Section End -->
+
+    <!-- Search model Start -->
+    <div class="search-model">
+        <div class="h-100 d-flex align-items-center justify-content-center">
+            <div class="search-close-switch">+</div>
+            <form class="search-model-form">
+                <input type="text" id="search-input" placeholder="Search here.....">
+            </form>
+        </div>
+    </div>
+    <!-- Search model end -->
+
+    <!-- header-section Start -->
+    <div class="container-logo">
+  <h1 class="title">eFuse</h1>
+  <h1 class="title title-large">eFuse</h1>
+  <div id="img-1" class="img-container">   
+    <img class="img" src="https://cdn.wallpapersafari.com/78/74/QfSdUt.jpg">
+  </div>
+  
+  <div class="img-container second-animation">    
+    <img class="img" src="./Images/2.jpg">
+  </div>
+  
+  <div class="img-container third-animation">    
+    <img class="img" src="https://images2.alphacoders.com/474/thumb-1920-474206.jpg">
+  </div>
+  
+  <div class="img-container fourth-animation">    
+    <img class="img nba" src="https://wallpapercave.com/wp/wp3639738.jpg">
+  </div>
+
+  <div class="img-container fifth-animation">    
+    <img class="img" src="http://hdqwalls.com/wallpapers/fortnite-g5.jpg">
+  </div>  
+  
+  <div id="img-6" class="img-container sixth-animation">    
+    <img class="img" src="./Images/1 (3).jpg">
+  </div>  
+    
+  <div id="img-7" class="img-container seventh-animation">    
+    <img class="img" src="https://images4.alphacoders.com/885/thumb-1920-885543.jpg">
+  </div>
+</div>
+<!-- header-section End-->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+<!-- Header End -->
+
+<!-- News & Updates -->
+
+
+
+
+
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"></script>
+    <script src="./JS/app.js"></script>
+
+  </body>
+</body>
+</html>

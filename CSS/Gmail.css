@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  .container{
+    max-width: 1100px;
+    height: auto;
+    margin: auto;
+  }
+  
+  .card{
+  width: 350px;
+  height: 500px;
+  background-color: white;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #5e5e5e;
+  
+  }
+  
+  .card a{
+    text-decoration: none;
+    color: #F1D204;
+  }
+  .card img{
+    width: 350px;
+    height: 250px;
+  }
+  
+  .content{
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    
+    height: 250px;
+   
+  }
+  .content p{
+    line-height:30px ;
+  }
+  .cardsparent{
+    max-width: 1100px;
+    display: flex;
+   gap: 20px;
+    flex-wrap: wrap;
+  }
+  
+  section{
+    background-color: #222F36;
+    padding-block: 20px;
+    
+  }

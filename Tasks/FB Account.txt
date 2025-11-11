@@ -1,0 +1,187 @@
+<html>
+
+<head>
+
+<title> FB Account Form </title>
+
+</head>
+
+<body 
+style="background-color:#f1f2f6">
+
+<form 
+style="color:#0566FE;
+text-align: center;
+font-size:60px;
+font-family: arial"> 
+<b> facebook </b>
+
+<table border="0" bgcolor="white" align="center" width="430" height="500">
+
+<tr>
+<td align="center">
+<h1 style="color: black;
+font-family: arial;
+margin:0;"> Create a new account
+</h1>
+<p style="color:#4d4d4d;
+font-family: arial;
+font-size:16px;
+align: center;
+margin:0;"> 
+It's quick and easy. </p>
+<hr>
+</td>
+</tr>
+
+
+<tr>
+<td border="none">
+<input type="text" placeholder="First Name" required> 
+<input type="text" placeholder="Last Name" required> 
+</td>
+</tr>
+
+<tr> 
+<td
+style="color:#4d4d4d; padding-left:10px;">
+<label> <b>Date of Birth?</b> </label>
+</td>
+</tr>
+
+<tr>
+<td style="padding-left:10px;">
+<select>
+<option> Month </option>
+<option> Jan </option>
+<option> Feb </option>
+<option> Mar </option>
+<option> Apr </option>
+<option> May </option>
+<option> Jun </option>
+<option> Jul </option>
+<option> Aug </option>
+<option> Sep </option>
+<option> Oct </option>
+<option> Nov </option> 
+<option> Dec </option>
+</select>
+
+<select>
+<option> Date </option>
+<option> 1 </option>
+<option> 2 </option>
+<option> 3 </option>
+<option> 4 </option> 
+<option> 5 </option>
+<option> 6 </option>
+<option> 7 </option>
+<option> 8 </option>
+<option> 9 </option>
+<option> 10 </option>
+<option> 11 </option>
+<option> 12 </option>
+<option> 13 </option>
+<option> 14 </option>
+<option> 15 </option>
+<option> 16 </option>
+<option> 17 </option>
+<option> 18 </option>
+<option> 19 </option>
+<option> 20 </option>
+<option> 21 </option>
+<option> 22 </option>
+<option> 23 </option>
+<option> 24 </option>
+<option> 25 </option>
+<option> 26 </option>
+<option> 27 </option>
+<option> 28 </option>
+<option> 29 </option>
+<option> 30 </option>
+</select>
+
+<select>
+<option> Year </option>
+<option> 2021 </option>
+<option> 2022 </option>
+<option> 2023 </option>
+<option> 2024 </option> 
+<option> 2025 </option>
+</select>
+</td>
+</tr>
+
+<tr> 
+<td 
+style="color:#4d4d4d; padding-left:10px;">
+<label> <b> Gender? </b> </label> 
+</td>
+</tr>
+
+<tr>
+<td
+style="margin-right:20px;
+padding-left:15px;">
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female 
+<input type="radio" name="g"> Custom 
+</td>
+</tr>
+
+<tr>
+<td style="padding-left:10px;">
+<input type="text" placeholder="Mobile number or email" required> 
+</td>
+</tr>
+
+<tr>
+<td style="padding-left:10px;">
+<input type="text" placeholder="New password" required> 
+</td>
+</tr>
+
+<tr>
+<td 
+style="color:#4d4d4d;
+font-family:arial;
+font-size:12px;
+padding-left:3px;">
+<p>
+"People who use our service may have uploaded your contact information to Facebook.Learn more." <br>
+<br>
+By clicking Sign Up, you agree to our Terms, Privacy Policy and Cookies Policy. You may receive SMS Notifications from us and can opt out any time.
+</p>
+</td>
+</tr>
+
+<tr>
+<td align="center"> 
+<input type="submit" value="Sign up" 
+style="background-color:#00A602;
+color:white; 
+width:150; 
+height:30;
+border:1px solid #00A602; 
+border-radius:7px;">
+</td>
+</tr>
+
+<tr>
+<td align="center"> 
+<font style="color:#0B66FC;
+text-align:center;
+font-size:18px;"> 
+<b> Already have an account? </b>
+</font>
+</td>
+</tr>
+
+
+</table>
+
+</form>
+
+</body>
+
+</html>

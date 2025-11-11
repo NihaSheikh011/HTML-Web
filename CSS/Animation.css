@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.box1{
+    width: 400px;
+    height: 400px;
+    background: yellow;
+    border: 10px solid orangered;
+    margin: 100px;
+    margin-left: 450px; 
+    transition: transform 0.6s ease;
+}
+
+.fa-play{
+    color: black;
+    font-size: 120px;
+    margin: 120px;
+    margin-left: 120px; 
+} 
+
+/* .box1:hover{
+   transform: rotate(360deg);
+} */
+
+.box1 + input[type="checkbox"]:checked + .box1 {
+    height: 900px;
+    transform: rotate(360deg); 
+} 
+
+.fa-pause{
+    color: black;
+    font-size: 120px;
+    display: none;
+} 

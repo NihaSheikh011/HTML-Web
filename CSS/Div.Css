@@ -1,0 +1,53 @@
+*{
+
+margin: 10px;
+
+}
+
+.orange{
+
+width: 80px;
+height: 80px;
+background-color: orange;
+border-radius: 6px;
+
+}
+
+.yellow{
+
+width: 80px;
+height: 80px;
+background-color: yellow;
+border-radius: 6px;
+margin-left: 90px;
+
+
+}
+
+.green{
+
+width: 80px;
+height: 80px;
+background-color: green;
+border-radius: 6px;
+
+}
+
+.black{
+
+width: 80px;
+height: 80px;
+background-color: black;
+border-radius: 6px;
+margin-left: 100px;
+
+}
+
+div{
+
+width: 80px;
+height: 80px;
+background-color: blue;
+border-radius: 6px;
+
+}

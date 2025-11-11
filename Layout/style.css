@@ -1,0 +1,51 @@
+.header{
+    background-color: #58CFB3;
+}
+
+.nav{
+    background-color: #00796b;
+}
+
+.search{
+    background-color: #00bcd4;
+}
+
+.media{
+    background-color: #039be5;
+}
+
+.sign{
+    background-color: hsl(218, 100%, 58%);
+}
+
+.banner{
+    background-color: #ff5722;
+}
+
+.copy{
+    background-color: #ff8a65;
+}
+
+.products{
+    background-color: #f06292;
+}
+
+.blog{
+    background-color: #ff7043;
+}
+
+.categories{
+    background-color: #ffd900;
+}
+
+.side-nav{
+    background-color: #ffd600;
+}
+
+.offers{
+    background-color: #ffeb3b ;
+}
+
+.footer{
+    background-color: #2B8681;
+}

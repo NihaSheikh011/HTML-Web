@@ -1,0 +1,92 @@
+/* For tablets */
+@media (max-width: 900px) {
+    .cards {
+      justify-content: center;
+    }
+  
+    .card {
+      width: 45%;
+    }
+  
+    .mac-cheese {
+      flex-direction: column;
+      text-align: center;
+    }
+  
+    .mac-text {
+      text-align: center;
+    }
+  
+    .mac-image img {
+      width: 80%;
+    }
+
+    .again{
+        width: 80%;
+        flex-direction: column;
+        text-align: center;
+        font-size: 12px;
+      }
+    
+      .btn{
+        font-size: 10px;
+       
+      }
+  }
+  
+  /* For mobile */
+  @media (max-width: 600px) {
+    .h1 {
+      font-size: 12px;}
+
+  @media (max-width: 460px) {
+      .h2 {
+        font-size: 12px;
+      }
+
+      .p{
+      font-size: 10px;
+      }
+    }
+    
+    .card {
+      width: 100%;
+    }
+  
+    /* .navbar {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .nav-links {
+      justify-content: center;
+    } */
+  
+    .mac-image img {
+      width: 100%;
+    }
+
+    .again{
+      width: 100%;
+      flex-direction: column;
+      text-align: center;
+      font-size: 10px;
+    }
+  
+    .btn{
+      font-size: 8px;
+     
+    }
+
+   @media (max-width:680px) {
+      .resnav ul{
+        display: none;
+      }
+
+      .resnav ul + label i{
+        display: block;
+      }
+      
+    }
+
+   }

@@ -1,0 +1,175 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    width: auto;
+    height: 70px;
+    background-color: black;
+
+}
+
+nav{
+    width: auto;
+    height: 70px;
+    background-color: royalblue;
+    display: flex;
+    justify-content: flex-end;
+
+}
+
+main{
+    width: auto;
+    height: 800px;
+    background-color: rgb(206, 208, 218);
+    display: flex;
+    gap: 5px;
+    justify-content: center;
+    align-items: center;
+
+}
+
+footer{
+    width: auto;
+    height: 150px;
+    background-color: black;
+
+}
+
+/* ul 1 */
+nav ul{
+
+    top: 100px;
+    position: absolute;
+    margin-right: 200px;
+}
+
+nav ul li{
+    list-style-type: none;
+    display: inline;
+    position: relative;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    background-color: black;
+    padding: 10px;
+    margin-left: 10px;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+nav ul li a:hover{
+    background-color: white;
+    color: black;
+}
+
+/* ul 2 */
+nav ul li ul li{
+    display: block;
+    margin-bottom: 20px;
+}
+
+nav ul li ul{
+    position: absolute;
+    left: 5px;
+    top: 39px;
+    display: none;
+}
+
+nav ul li ul li a{
+    padding-inline: 17px;
+    border-bottom: 2px solid white;
+}
+
+nav ul li:hover ul{
+    display: block;
+}
+
+/* ul 3*/
+
+.mobile ul{
+    top: 1px;
+    position: absolute;
+    margin-bottom: 200px;
+}
+
+.mobile ul li{
+    display: inline;
+    position: relative;
+    
+}
+ 
+.mobile ul li a{
+    margin-left: 100px;
+    transition: 0.3s;
+    
+}
+
+.mobile ul li a:hover{
+    background-color: white;
+    color: black;
+}
+  /*  
+.mobile ul li ul li{
+    display: block;
+    margin-bottom: 20px;
+}
+
+.mobile ul li ul{
+    position: absolute;
+    left: 0;
+    top: 100px;
+    display: none;
+}
+ 
+.mobile ul li ul li a{
+    padding-inline: 17px;
+    border-bottom: 2px solid white;
+}
+
+.mobile ul li:hover ul{
+    display: block;
+}
+
+.box{
+    width: 600px;
+    height: 400px;
+    background-color: rgb(44, 44, 44);
+    border-radius: 20px;
+    display: flex;
+    position: relative;
+    transition: 0.3s;
+    overflow: hidden;
+    /* h3 */
+    font-size: 36px;
+    color: #00FFF0;
+    justify-content: center;
+    align-items: center;
+}   
+
+.box:hover{
+    box-shadow: 0px 0px 40px #00FFF0;
+    transform: scale(1.1);
+}
+
+.innerbox{
+    width: 40px;
+    height: 850px;
+    background-color: #00FFF0;
+    box-shadow: 0px 0px 40px #00FFF0;
+    position: absolute;
+    opacity:0.2px;
+    top: -520px;
+    left: 160px;
+    transform: rotate(70deg);
+    transition: 0.3s;
+}
+
+.box:hover .innerbox{
+    top: 250px;
+    left: 230px;
+}
+

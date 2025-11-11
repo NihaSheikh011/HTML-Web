@@ -1,0 +1,66 @@
+.container{
+
+    width: 600px;
+    height: auto;
+    background-color: white;
+    border: 2px solid black;
+    margin: auto;
+    padding: auto;
+}
+
+/* header */
+.container > div{
+    width: 600px;
+    height: 80px;
+    background-color: peachpuff;
+    margin-top: 0px;
+    text-align: center;
+}
+
+/* nav */
+.container > div+ div{
+    width: 600px;
+    height: 80px;
+    background-color: skyblue;
+    margin-top: 0px;
+    text-align: center;
+}
+
+/* section */
+.container > div+ div+ div{
+    width: 400px;
+    height: 80px;
+    background-color: greenyellow;
+    margin-top: 0px;
+    text-align: center;
+}
+
+/* article */
+.container > div+ div+ div+ div{
+    width: 400px;
+    height: 80px;
+    background-color: yellow;
+    margin-top: 0px;
+    text-align: center;
+}
+
+/* aside */
+.container > div+ div+ div+ div+ div{
+    width: 200px;
+    height: 160px;
+    background-color: plum;
+    margin-top: 0px;
+    margin-left: 400px;
+    margin-top: -160px;
+    text-align: center;
+}
+
+/* footer */
+.container > div+ div+ div+ div+ div+ div{
+    width: 600px;
+    height: 80px;
+    background-color: goldenrod;
+    margin-top: 0px;
+    margin-left: 0px;
+    text-align: center;
+}

@@ -1,0 +1,53 @@
+@media screen and (min-width: 768px) {
+    .carousel-caption{
+        bottom: 70px;
+    }
+
+    .carousel-caption p{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 991px) {   
+    .card{
+        width: 100%;
+        margin-bottom: 30px;
+        
+    }
+    
+    .img-area img{
+        width: 100%;
+    }
+}
+
+
+@media screen and (max-width: 767px){
+    .navbar-nav{
+        text-align: center;
+    }
+
+    .carousel-caption{
+        bottom: 125px;
+    }
+
+    .carousel-caption h5{
+        padding: 10px 15px;
+        font-size: 15px;
+    }
+
+    .carousel-caption a{
+        padding: 10px 15px;
+    }
+
+    .carousel-caption p{
+        width: 100%;
+        line-height: 1.6;
+        font-size: 12px;
+    }
+}
+
+@media screen and (max-width: 430px){
+    .about-img{
+        width: 100%; 
+    }
+}

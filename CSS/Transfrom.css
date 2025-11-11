@@ -1,0 +1,60 @@
+.container{
+    width: 500px;
+    height: 700px;
+    background-color: lightgray;
+    margin: auto;
+}
+
+.door{
+    width: 400px;
+    height: 400px;
+    background:url(../Gallery/Web\ Dev.jpg);
+    background-size: c;
+    background-repeat:no-repeat;
+    perspective: 1000px;
+}
+
+.box{
+    width: 600px;
+    height: 600px;
+    background:url(../Gallery/Web\ Dev.jpg);
+    background-size: 600px 600px;
+    background-repeat:no-repeat;
+    perspective: 1000px;
+
+}
+
+.box1{
+    width: 300px;
+    height: 600px;
+    background:url(../Gallery/wooden.jpeg);
+    background-repeat:no-repeat;
+    background-size: 300px 600px;
+    box-sizing: border-box;
+    transition: 1.2s;
+    transform: rotateY(0deg);
+
+}
+
+.box2{
+    width: 300px;
+    height: 600px;
+    background:url(../Gallery/wooden.jpeg);
+    margin-top: -600px;
+    margin-left: 300px;
+    background-repeat:no-repeat;
+    background-size: 300px 600px;
+    box-sizing: border-box;
+    transition: 1.2s;
+    transform: rotateY(0deg);
+}
+
+.box:hover .box1{
+    transform: rotateY(100deg);
+    transform-origin: top left;
+}
+
+.box:hover .box2{
+    transform: rotateY(-100deg);
+    transform-origin: top right;
+}

@@ -1,0 +1,15 @@
+nav{
+    background-color: lightgrey;
+}
+
+.sh{
+    display: none;
+
+}
+
+.box{
+    width: 400px;
+    height: 400px;
+    background-color: blanchedalmond;
+    transition: 0.3s;
+}

@@ -1,0 +1,57 @@
+  *{
+    margin:auto;
+    padding: auto;
+  }
+
+  body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+    background-color: #f8f9fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  h1 { 
+    text-align: center;
+  }
+
+  label { 
+    display: block; 
+    margin-top: 10px; 
+  }
+
+  input {
+    padding: 6px;
+    width: 100%;
+    margin-top: 4px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+  }
+
+  th, td {
+    border: 1px solid #ccc;
+    padding: 8px;
+    text-align: center;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 8px 12px;
+    cursor: pointer;
+  }
+
+   #totalBox {
+    margin-top: 20px;
+    text-align: right;
+  }
+
+  @media print{
+    button{
+      display: none;
+    }
+  }

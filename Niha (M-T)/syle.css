@@ -1,0 +1,51 @@
+.container{
+    width: 90%;
+    height: auto;
+    background-color: #2C2638;
+    border-radius: 50px;
+}
+
+.img{
+    padding: 10px;
+    margin: 16px;
+    border-radius: 50px;
+}
+
+.from{
+    color: #fff;
+}
+
+h1, h6{
+    color: #fff;
+}
+
+.btn{
+    background-color: #6E59AF;
+    border-radius: 10px;
+    border: 1px solid #6E59AF;
+    padding-left: 30%;
+    padding-right: 30%;
+}
+
+input[type="text"] {
+  width: 270px;
+  border-radius: 10px;
+  border: 1px solid #6E59AF ;
+  padding: 8px;
+  font-size: 16px;
+  color: #333;
+}
+
+.fa-check {
+  font-size: 22px;
+  position: absolute;
+  right: 18%;
+  top: 44%;
+}
+
+ .fa-xmark{
+  font-size: 22px;
+  position: absolute;
+  right: 18%;
+  top: 44%;
+ }

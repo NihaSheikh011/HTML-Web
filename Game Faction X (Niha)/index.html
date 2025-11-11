@@ -1,0 +1,1296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Faction X </title>
+
+    <link rel="stylesheet" href="./CSS/style.css">
+    <link rel="stylesheet" href="./CSS/media qurey.css">
+    <link rel="stylesheet" href=https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@icon/elegant-icons@0.0.1-alpha.4/elegant-icons.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jquery-bar-rating/1.2.2/themes/bars-1to10.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.2.0/magnific-popup.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.0/slicknav.min.css">
+    <link rel="stylesheet" href="https://adjaeg.github.io/fntaw_personal/css/all.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.0.7/css/swiper.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800,900&display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css?family=Cinzel:400,700,900&display=swap" rel="stylesheet">
+
+</head>
+<body>
+   <!-- Header Start -->
+    <header class="header-section">
+      <div class="ht-options">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-6 col-md-8">
+            <div class="ht-widget">
+              <ul>
+                <li><i class="fa-solid fa-cloud-sun"></i> <span>19<sup>c</sup></span>Karachi</li>
+                <li><i class="fa-solid fa-calendar-days"></i> Nov 07, 2025</li>
+                <li class="signup-switch signup-open"><i class="fa fa-sign-out"></i> Login / Sign up
+                </li>
+              </ul>
+              </div>
+              </div>
+        <div class="col-lg-6 col-md-4">
+            <div class="ht-social">
+                <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </div>
+</div>
+      </div>
+    </header>
+
+ <!-- Side Nav Start-->
+<body class="group-5">
+<filter class="uniformDark"></filter>
+
+  <div id="mainNav">
+    <nav id="navItself">
+      <section class="userInfo">
+
+        <button id="userLinksBtn" class="iconButton">
+          <i class="fa-solid fa-bars"></i>
+          <span class="linkText">Navigation</span>
+        </button>
+        <button id="switchAccountBtn" class="iconButton">
+          <i class="fa-solid fa-arrows-repeat"></i>
+          <span class="linkText">Switch Accounts</span>
+        </button>
+
+        <div class="loggedIn">
+          <a href="#" class="viewingUser"></a>
+        </div>
+        <div class="notLoggedIn viewingUser" style="display: none;">
+          Guest
+        </div>
+      </section>
+      <section class="userLinks">
+        <a href="#" class="guestLink" style="display: none;">
+          <i class="fa-solid fa-right-to-bracket"></i>
+          <span class="linkText">Log In</span>
+        </a>
+        <a href="#" class="guestLink" style="display: none;">
+          <i class="fa-solid fa-user-plus"></i>
+          <span class="linkText">Register</span>
+        </a>
+
+        <a href="#" class="memberLink">
+          <i class="fa-solid fa-gear"></i>
+          <span class="linkText">Account Settings</span>
+        </a>
+        <a href="#" class="memberLink new-0">
+          <i class="fa-solid fa-envelope"></i>
+          <span class="linkText"><b>0</b> Messages</span>
+          <span class="alertBubble"></span>
+        </a>
+        <a href="#" class="memberLink new-0">
+          <i class="fa-solid fa-bell"></i>
+          <span class="linkText"><b>0</b> Alerts</span>
+          <span class="alertBubble"></span>
+        </a>
+      </section>
+
+    </nav>
+  </div>
+
+  <div id="userLinksPopup" class="popup hidden">
+    <div class="popupContainer">
+      <div class="memberPopup">
+        <section class="linkIMG">
+          <img src="./Images/2 (4).jpg">
+        </section>
+        <section class="linkGroup">
+          <strong>Informative</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Guidebook</b> <span>member handbook</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Maintenance</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Reservations</b> <span>reserve a face</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Moderation</b> <span>character and threads</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Redemption</b> <span>awards and points</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Utilities</strong>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Templates</b> <span>optional use</span></span>
+          </a>
+
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Points Store</b> <span>inventory management</span></span>
+          </a>
+        </section>
+      </div>
+      <div class="guestPopup" style="display: none;">
+        <section class="linkIMG">
+          <img src="https://s14.gifyu.com/images/bssns.webp">
+        </section>
+        <section class="linkGroup">
+          <strong>Getting Started</strong>
+          <a href="#">
+            <i class="fa-solid fa-book-sparkles"></i>
+            <span><b>New User's Guide</b> <span>getting started</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <span><b>Guidelines</b> <span>rules and regulations</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-box-open"></i>
+            <span><b>Premise</b> <span>the unfolding story</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-tree-city"></i>
+            <span><b>Setting</b> <span>home, sweet, home</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-people-group"></i>
+            <span><b>Membergroups</b> <span>character origins</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>Character Creation</strong>
+          <a href="#">
+            <i class="fa-solid fa-list-ul"></i>
+            <span><b>Claims</b> <span>taken</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-user-magnifying-glass"></i>
+            <span><b>Classifieds</b> <span>most wanted</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-compass-drafting"></i>
+            <span><b>Subplots</b> <span>and their canon roles</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-folder"></i>
+            <span><b>Directory</b> <span>accepted characters</span></span>
+          </a>
+        </section>
+        <section class="linkGroup">
+          <strong>External</strong>
+          <a href="#">
+            <i class="fa-brands fa-discord"></i>
+            <span><b>Discord</b> <span>join our server</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-brands fa-discord"></i>
+            <span><b>Credits</b> <span>glowing accolades</span></span>
+          </a>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <div id="switchAccountPopup" class="popup hidden">
+    <div class="popupContainer">
+      <div class="switchContainer">
+        <section class="linkGroup">
+          <a href="#">
+            <i class="fa-solid fa-file-user"></i>
+            <span><b>Upload new avatar</b> <span> dimensions: 300x500</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Purchase character slot</b> <span>from our points store</span></span>
+          </a>
+          <a href="#">
+            <i class="fa-solid fa-store"></i>
+            <span><b>Log Out</b> <span>see you later!</span></span>
+          </a>
+        </section>
+        <section class="linkIMG">
+          <img src="./Images/101.png">
+        </section>
+        <section class="loggedInChar">
+          <div class="loggedInUser">
+            Logged in as <b>Billie Rourke</b>
+          </div>
+          <div class="accounts">
+            <a href="#"><img src="./Images/3 (2).jpg"></a>
+            <a href="#"><img src="./Images/1 (3).jpg"></a>
+            <a href="#"><img src="./Images/1 (4).jpg"></a>
+            <a href="#"><img src="./Images/1 (5).jpg"></a>
+            <a href="#"><img src="./Images/2 (1).jpg"></a>
+            <a href="#"><img src="./Images/2.jpg"></a>
+          </div>
+          <section class="linkGroup">
+            <a href="#">
+              <i class="fa-solid fa-file-user"></i>
+              <span><b>Edit subaccounts</b> <span> add or remove characters</span></span>
+            </a>
+          </section>
+        </section>
+
+      </div>
+    </div>
+  </div>
+   <!-- Side Nav End-->
+
+   <!-- Main Nav Start -->
+  <header id="desktopHeader">
+    <div class="nav-options">
+    <div class="container">
+      <div class="nav-search search-switch">
+        <i class="fa fa-search"></i>
+      </div>
+      <div class="nav-menu">
+        <ul>
+        <li class="active"><a href="./index.html"><span>Home</span></a></li>
+        <li class="mega-menu"><a href="#"><span>Platform <i class="fa fa-angle-down"></i></span></a>
+          <div class="megamenu-wrapper">
+            <ul class="mw-nav">
+              <li><a href="#"><span>Playstation</span></a></li>
+              <li><a href="#"><span>Windows</span></a></li>
+              <li><a href="#"><span>Mobile</span></a></li>
+              <li><a href="#"><span>Xbox</span></a></li>
+            </ul>
+    <div class="mw-post">
+      <div class="mw-post-item">
+        <div class="mw-pic">
+          <img src="Images/mm-1.jpg" alt="">
+        </div>
+    <div class="mw-text">
+      <h6><a href="#">A Monster Prom poster got hijacked for a Papa Roach concert...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+          <li><i class="fa fa-comment-o"></i> 12</li>
+        </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-2.jpg" alt="">
+      </div>
+    <div class="mw-text">
+      <h6><a href="#">A new Borderlands 3 trailer introduces Moze and her...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> May 15, 2015</li>
+          <li><i class="fa fa-comment-o"></i> 20</li>
+        </ul>
+      </div>
+      </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-3.jpg" alt="">
+      </div>
+    <div class="mw-text">
+    <h6><a href="#">Teamfight Tactics is in chaos after today's patch...</a></h6>
+      <ul>
+        <li><i class="fa fa-clock-o"></i> Dec 06, 2021</li>
+        <li><i class="fa fa-comment-o"></i> 34</li>
+      </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-4.jpg" alt="">
+      </div>
+    <div class="mw-text">
+      <h6><a href="#">Borderlands 2 dev explains why there's mysterious boxes...</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Feb 28, 2019</li>
+          <li><i class="fa fa-comment-o"></i> 60</li>
+        </ul>
+    </div>
+    </div>
+    <div class="mw-post-item">
+      <div class="mw-pic">
+        <img src="Images/mm-5.jpg" alt="">
+    </div>
+    <div class="mw-text">
+      <h6><a href="#">Capcom asks select fans to test new Resident Evil game</a></h6>
+        <ul>
+          <li><i class="fa fa-clock-o"></i> Nov 19, 2017</li>
+          <li><i class="fa fa-comment-o"></i> 55</li>
+        </ul>
+    </div>
+  </div>
+</div>
+</div>
+</li>
+  <li>
+    <a href="#"><span>Pages <i class="fa fa-angle-down"></i></span></a>
+    <ul class="dropdown">
+      <li><a href="./Categorie/index.html">Categories</a></li>
+      <li><a href="./Typo/TYPOGRAHY.HTML">Typography</a></li>
+      <li><a href="./Gallery/POST GALLERY.HTML">Post gallery</a></li>s
+      <li><a href="./Contact/CONTACT/CONTACT.HTML">Contact</a></li>
+    </ul>
+  </li>
+  <li><a href="#"><span>News </span></a></li>
+  <li><a href="#"><span>Reviews </span></a></li>
+  <li><a href="#"><span>Contact </span></a></li>
+  </ul>
+  </div>
+</div>
+</div>
+  </header>
+  <!-- Main Nav End -->
+
+        <!-- Sign Up Section Start -->
+    <div class="signup-section">
+    <div class="signup-close"><i class="fa fa-close"></i></div>
+     <div class="signup-text">
+        <div class="container">
+        <div class="signup-title">
+            <h2>Sign up</h2>
+            <p>Fill out the form below to recieve a free and confidential</p>
+    </div>
+    <form action="#" class="signup-form">
+    <div class="sf-input-list">
+        <input type="text" class="input-value" placeholder="User Name*">
+        <input type="text" class="input-value" placeholder="Password">
+        <input type="text" class="input-value" placeholder="Confirm Password">
+        <input type="text" class="input-value" placeholder="Email Address">
+        <input type="text" class="input-value" placeholder="Full Name">
+    </div>
+    <div class="radio-check">
+    <label for="rc-agree">I agree with the term & conditions
+        <input type="checkbox" id="rc-agree">
+        <span class="checkbox"></span>
+    </label>
+    </div>
+    <button type="submit"><span>REGISTER NOW</span></button>
+    </form>
+</div>
+</div>
+</div>
+    <!-- Sign Up Section End -->
+
+    <!-- Search model Start -->
+    <div class="search-model">
+        <div class="h-100 d-flex align-items-center justify-content-center">
+            <div class="search-close-switch">+</div>
+            <form class="search-model-form">
+                <input type="text" id="search-input" placeholder="Search here.....">
+            </form>
+        </div>
+    </div>
+    <!-- Search model End -->
+
+    <!-- header-section Start -->
+    <div class="container-logo">
+  <h1 class="title">eFuse</h1>
+  <h1 class="title title-large">eFuse</h1>
+  <div id="img-1" class="img-container">   
+    <img class="img" src="https://cdn.wallpapersafari.com/78/74/QfSdUt.jpg">
+  </div>
+  
+  <div class="img-container second-animation">    
+    <img class="img" src="./Images/2.jpg">
+  </div>
+  
+  <div class="img-container third-animation">    
+    <img class="img" src="https://images2.alphacoders.com/474/thumb-1920-474206.jpg">
+  </div>
+  
+  <div class="img-container fourth-animation">    
+    <img class="img nba" src="https://wallpapercave.com/wp/wp3639738.jpg">
+  </div>
+
+  <div class="img-container fifth-animation">    
+    <img class="img" src="http://hdqwalls.com/wallpapers/fortnite-g5.jpg">
+  </div>  
+  
+  <div id="img-6" class="img-container sixth-animation">    
+    <img class="img" src="./Images/n.jpg">
+  </div>  
+    
+  <div id="img-7" class="img-container seventh-animation">    
+    <img class="img" src="https://images4.alphacoders.com/885/thumb-1920-885543.jpg">
+  </div>
+</div>
+<!-- header-section End-->
+   <!-- Header End -->
+
+   <!-- News Start -->
+    <section class="latest-preview-section">
+    <div class="container">
+        <div class="row">
+        <div class="col-lg-12">
+          <div class="section-title">
+            <h5>News & Updates</h5>
+        </div>
+    </div>
+</div>
+<!-- Swiper Slider -->
+       <div class="swiper-container main-slider loading">
+<div class="swiper-wrapper">
+ <div class="swiper-slide">
+   <figure class="slide-bgimg" style="background-image:url(./Images/ah.jpeg)" data-swiper-parallax-x="50%">
+     <img src="./Images/ah.jpeg" class="entity-img"/>
+   </figure>
+   <div class="content">
+     <p class="title">Shaun Matthews</p>
+     <span class="caption" data-swiper-parallax-x="30%" data-swiper-parallax-opacity="0">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</span>
+   </div>
+ </div>
+ <div class="swiper-slide">
+   <figure class="slide-bgimg" style="background-image:url(./Images/ao.jpeg)" data-swiper-parallax-x="50%">
+     <img src="./Images/ao.jpeg" class="entity-img" />
+   </figure>
+   <div class="content">
+     <p class="title">Alexis Berry</p>
+     <span class="caption" data-swiper-parallax-x="30%" data-swiper-parallax-opacity="0">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</span>
+   </div>
+ </div>
+ <div class="swiper-slide">
+   <figure class="slide-bgimg" style="background-image:url(./Images/v.jpeg)" data-swiper-parallax-x="50%">
+     <img src="./Images/v.jpeg" class="entity-img" />
+   </figure>
+   <div class="content">
+     <p class="title">Billie	Pierce</p>
+     <span class="caption" data-swiper-parallax-x="30%" data-swiper-parallax-opacity="0">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</span>
+   </div>
+ </div>
+ <div class="swiper-slide">
+   <figure class="slide-bgimg" style="background-image:url(./Images/ae.jpeg)" data-swiper-parallax-x="50%">
+     <img src="./Images/ae.jpeg" class="entity-img" />
+   </figure>
+   <div class="content">
+     <p class="title">Trevor	Copeland</p>
+     <span class="caption" data-swiper-parallax-x="30%" data-swiper-parallax-opacity="0">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</span>
+   </div>
+ </div>
+ <div class="swiper-slide">
+   <figure class="slide-bgimg" style="background-image:url(./Images/ab.jpeg)" data-swiper-parallax-x="50%">
+     <img src="./Images/ab.jpeg" class="entity-img" />
+   </figure>
+   <div class="content">
+     <p class="title">Bernadette	Newman</p>
+     <span class="caption" data-swiper-parallax-x="30%" data-swiper-parallax-opacity="0">Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book.</span>
+   </div>
+ </div>
+</div>
+</div>
+<div class="swiper-button-prev swiper-button-white"></div>
+<div class="swiper-button-next swiper-button-white"></div>
+<!-- Thumbnail navigation -->
+<div class="swiper-container nav-slider loading">
+  <div class="swiper-wrapper" role="navigation">
+    <div class="swiper-slide">
+      <figure class="slide-bgimg" style="background-image:url(./Images/ah.jpeg)">
+        <img src="./Images/ah.jpeg" class="entity-img" />
+           </figure>
+           <div class="content">
+             <p class="title">Shaun Matthews</p>
+           </div>
+         </div>
+         <div class="swiper-slide">
+           <figure class="slide-bgimg" style="background-image:url(./Images/ao.jpeg)">
+             <img src="./Images/ao.jpeg" class="entity-img" />
+           </figure>
+           <div class="content">
+             <p class="title">Alexis Berry</p>
+           </div>
+         </div>
+         <div class="swiper-slide">
+           <figure class="slide-bgimg" style="background-image:url(./Images/v.jpeg)">
+             <img src="./Images/v.jpeg" class="entity-img" />
+            </figure>
+           <div class="content">
+             <p class="title">Billie	Pierce</p>
+           </div>
+         </div>
+         <div class="swiper-slide">
+           <figure class="slide-bgimg" style="background-image:url(./Images/ae.jpeg)">
+             <img src="./Images/ae.jpeg" class="entity-img" />
+           </figure>
+          </div>
+           <div class="content">
+             <p class="title">Trevor	Copeland</p>
+           </div>
+         </div>
+         <div class="swiper-slide">
+           <figure class="slide-bgimg" style="background-image:url(./Images/ab.jpeg)">
+             <img src="./Images/ab.jpeg" class="entity-img" />
+           </figure>
+           <div class="content">
+             <p class="title">Bernadette	Newman</p>
+           </div>
+         </div>
+        </div>
+        </div>
+    </section>
+
+   <!-- Reviews Start -->
+ <section class="update-news-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="section-title">
+                        <h5><span>Latest Reviews</span></h5>
+                    </div>
+                    <div class="tab-elem">
+                        <ul class="nav nav-tabs" role="tablist">
+                            <li class="nav-item">
+                                <a class="nav-link active" data-toggle="tab" href="#tabs-1" role="tab"></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#tabs-2" role="tab"></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#tabs-3" role="tab"></a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-toggle="tab" href="#tabs-4" role="tab"></a>
+                            </li>
+                        </ul>Tab panes
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="tabs-1" role="tabpanel">
+                                <div class="row">
+                                    <div class="un-slider owl-carousel">
+                                        <div class="col-lg-12">
+                                            <div class="un-big-item set-bg" data-setbg="./Images/news-2.jpg">
+                                              <img src="./Images/news-1.jpg"/>
+                                                <div class="ub-text"> 
+                                                    <div class="label"><span>Reviews</span></div>
+                                                    <h5><a href="#">Get one of our favorite nvme ssds, the 2tb samsung
+                                                            970 evo, for $120 less than nomal</a></h5>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-3.jpg">
+                                                            <img src="./Images/news-3.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-4.jpg">
+                                                            <img src="./Images/news-4.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-2.jpg">
+                                                            <img src="./Images/news-2.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-12">
+                                            <div class="un-big-item set-bg" data-setbg="./Images/news-1.jpg">
+                                                <img src="./Images/news-1.jpg"/>
+                                                <div class="ub-text">
+                                                    <div class="label"><span>Reviews</span></div>
+                                                    <h5><a href="#">Get one of our favorite nvme ssds, the 2tb samsung
+                                                            970 evo, for $120 less than nomal</a></h5>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-3.jpg">
+                                                            <img src="./Images/news-3.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-4.jpg">
+                                                            <img src="./Images/news-4.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-2.jpg">
+                                                            <img src="./Images/news-2.jpg"/>
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-pane fade" id="tabs-2" role="tabpanel">
+                                <div class="row">
+                                    <div class="un-slider owl-carousel">
+                                        <div class="col-lg-12">
+                                            <div class="un-big-item set-bg" data-setbg="./Images/news-1.jpg">
+                                                <div class="ub-text">
+                                                    <div class="label"><span>Reviews</span></div>
+                                                    <h5><a href="#">Get one of our favorite nvme ssds, the 2tb samsung
+                                                            970 evo, for $120 less than nomal</a></h5>
+                                                    <ul>
+                                                        <li>by <span>Admin</span></li>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-3.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-4.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-2.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-lg-12">
+                                            <div class="un-big-item set-bg" data-setbg="./Images/news-1.jpg">
+                                                <div class="ub-text">
+                                                    <div class="label"><span>Reviews</span></div>
+                                                    <h5><a href="#">Get one of our favorite nvme ssds, the 2tb samsung
+                                                            970 evo, for $120 less than nomal</a></h5>
+                                                    <ul>
+                                                        <li>by <span>Admin</span></li>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                            <div class="row">
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-3.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-4.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-md-4">
+                                                    <div class="un-item">
+                                                        <div class="un_pic set-bg" data-setbg="./Images/news-2.jpg">
+                                                            <div class="label"><span>Reviews</span></div>
+                                                        </div>
+                                                        <div class="un_text">
+                                                            <h6><a href="#">Downwell and space hulk: tactics are coming
+                                                                    to...</a></h6>
+                                                            <ul>
+                                                                <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                                <li><i class="fa fa-comment-o"></i> 20</li>
+                                                            </ul>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="sidebar-option">
+                        <div class="social-media">
+                            <div class="section-title">
+                                <h5>Social media</h5>
+                            </div>
+                            <ul>
+                                <li>
+                                    <div class="sm-icon"><i class="fa-brands fa-facebook-f"></i></div>
+                                    <span>Facebook</span>
+                                    <div class="follow">1,2k Follow</div>
+                                </li>
+                                <li>
+                                    <div class="sm-icon"><i class="fa-brands fa-twitter"></i></div>
+                                    <span>Twitter</span>
+                                    <div class="follow">1,2k Follow</div>
+                                </li>
+                                <li>
+                                    <div class="sm-icon"><i class="fa-brands fa-youtube"></i></div>
+                                    <span>Youtube</span>
+                                    <div class="follow">2,3k Subs</div>
+                                </li>
+                                <li>
+                                    <div class="sm-icon"><i class="fa-brands fa-instagram"></i></div>
+                                    <span>Instagram</span>
+                                    <div class="follow">2,6k Follow</div>
+                                </li>
+                            </ul>
+                        </div>
+                        <div class="hardware-guides">
+                            <div class="section-title">
+                                <h5>Hardware guides</h5>
+                            </div>
+                            <div class="trending-item">
+                                <div class="ti-pic">
+                                    <img src="Images/trending-5.jpg" alt="">
+                                </div>
+                                <div class="ti-text">
+                                    <h6><a href="#">A Monster Prom poster got hijacked for a Papa Roach concert...</a>
+                                    </h6>
+                                </div>
+                            </div>
+                            <div class="trending-item">
+                                <div class="ti-pic">
+                                    <img src="Images/trending-6.jpg" alt="">
+                                </div>
+                                <div class="ti-text">
+                                    <h6><a href="#">Facebook wants to read your thoughts with its augmented...</a></h6>
+                                </div>
+                            </div>
+                            <div class="trending-item">
+                                <div class="ti-pic">
+                                    <img src="Images/trending-7.jpg" alt="">
+                                </div>
+                                <div class="ti-text">
+                                    <h6><a href="#">This gaming laptop with a GTX 1660 Ti and 32GB of RAM is down...</a>
+                                    </h6>
+                                </div>
+                            </div>
+                            <div class="trending-item">
+                                <div class="ti-pic">
+                                    <img src="./Images/trending-8.jpg" alt="">
+                                </div>
+                                <div class="ti-text">
+                                    <h6><a href="#">Jalopy developer is making a game where you 'build stuff...</a></h6>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+   <!-- Reviews End -->
+
+       <!-- Videos Start -->
+    <section class="video-guide-section">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12">
+                    <div class="section-title">
+                        <h5>Videos guide</h5>
+                    </div>
+                </div>
+            </div>
+            <div class="tab-elem">
+                <ul class="nav nav-tabs" role="tablist">
+                    <li class="nav-item">
+                        <a class="nav-link active" data-toggle="tab" href="#tabs-5" role="tab">All</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="tab" href="#tabs-6" role="tab">Platform</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="tab" href="#tabs-7" role="tab">Hardware</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" data-toggle="tab" href="#tabs-8" role="tab">Reviews</a>
+                    </li>
+                </ul><!-- Tab panes -->
+                <div class="tab-content">
+                    <div class="tab-pane fade show active" id="tabs-5" role="tabpanel">
+                        <div class="row">
+                            <div class="vg-slider owl-carousel">
+                                <div class="col-lg-12">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="vg-item large-vg set-bg" data-setbg=".Images/videos-1">
+                                              <img src="./Images/u.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h5>THROUGH THE AGES' FIRST EXPANSION WILL BE RELEASING ON DIGITAL
+                                                        PLATFORMS...</h5>
+                                                    <ul>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 12</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="vg-item large-vg set-bg" data-setbg="Images/videos-2.jpg">
+                                              <img src="./Images/v.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h5>THROUGH THE AGES' FIRST EXPANSION WILL BE RELEASING ON DIGITAL
+                                                        PLATFORMS...</h5>
+                                                    <ul>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 12</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-3.jpg">
+                                              <img src="./Images/q.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-4.jpg">
+                                              <img src="./Images/r.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-5.jpg">
+                                              <img src="./Images/t.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-12">
+                                    <div class="row">
+                                        <div class="col-md-6">
+                                            <div class="vg-item large-vg set-bg" data-setbg="Images/videos-1.jpg">
+                                              <img src="./Images/x.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h5>THROUGH THE AGES' FIRST EXPANSION WILL BE RELEASING ON DIGITAL
+                                                        PLATFORMS...</h5>
+                                                    <ul>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 12</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <div class="vg-item large-vg set-bg" data-setbg="./Images/y.jpeg">
+                                              <img src="./Images/y.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h5>THROUGH THE AGES' FIRST EXPANSION WILL BE RELEASING ON DIGITAL
+                                                        PLATFORMS...</h5>
+                                                    <ul>
+                                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                                        <li><i class="fa fa-comment-o"></i> 12</li>
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="row">
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-3.jpg">
+                                              <img src="./Images/z.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-4.jpg">
+                                              <img src="./Images/t.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <div class="vg-item set-bg" data-setbg="Images/videos-5.jpg">
+                                              <img src="./Images/u.jpeg" >
+                                                <a href="https://www.youtube.com/watch?v=EzKkl64rRbM"
+                                                    class="play-btn video-popup"><i class="fa fa-play"></i></a>
+                                                <div class="vg-text">
+                                                    <h6>THis gam,ing laptop with Gtx 1660 ti and of ram is</h6>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Videos End -->
+
+        <!-- Gallery Start -->
+    <section class="instagram-post-section spad">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="section-title">
+                        <h5>Instagram</h5>
+                    </div>
+                    <div class="ip-item">
+                        <div class="ip-pic">
+                            <img src="Images/2 (1).jpg" alt="">
+                        </div>
+                        <div class="ip-text">
+                            <div class="label"><span>Reviews</span></div>
+                            <h5><a href="#">Here's an hour of side-quests from The Outer Worlds...</a></h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices...</p>
+                        </div>
+                    </div>
+                    <div class="ip-item">
+                        <div class="ip-pic">
+                            <img src="Images/2.jpg" alt="">
+                        </div>
+                        <div class="ip-text">
+                            <div class="label"><span>Windows</span></div>
+                            <h5><a href="#">Infinity Ward's focus isn't on battle royale, Call of...</a></h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices...</p>
+                        </div>
+                    </div>
+                    <div class="ip-item">
+                        <div class="ip-pic">
+                            <img src="Images/n.jpg" alt="">
+                        </div>
+                        <div class="ip-text">
+                            <div class="label"><span>Hardware</span></div>
+                            <h5><a href="#">Capcom asks select fans to test new Resident Evil game</a></h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices...</p>
+                        </div>
+                    </div>
+                    <div class="ip-item">
+                        <div class="ip-pic">
+                            <img src="Images/w.jpeg" alt="">
+                        </div>
+                        <div class="ip-text">
+                            <div class="label"><span>Playstation</span></div>
+                            <h5><a href="#">Teamfight Tactics is in chaos after today's patch...</a></h5>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua. Quis ipsum suspendisse ultrices...</p>
+                        </div>
+                    </div>
+                    <div class="pagination-item">
+                        <a href="#"><span>1</span></a>
+                        <a href="#"><span>2</span></a>
+                        <a href="#"><span>3</span></a>
+                        <a href="#"><span>Next</span></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-7">
+                    <div class="sidebar-option">
+                        <div class="insta-media">
+                            <div class="section-title">
+                                <h5>Instagram</h5>
+                            </div>
+                            <div class="insta-pic">
+                                <img src="Images/insta-1.jpg" alt="">
+                                <img src="Images/insta-2.jpg" alt="">
+                                <img src="Images/insta-3.jpg" alt="">
+                                <img src="Images/insta-4.jpg" alt="">
+                            </div>
+                        </div>
+                        <div class="best-of-post">
+                            <div class="section-title">
+                                <h5>Best of</h5>
+                            </div>
+                            <div class="bp-item">
+                                <div class="bp-loader">
+                                    <div class="loader-circle-wrap">
+                                        <div class="loader-circle">
+                                            <span class="circle-progress-1" data-cpid="id-1" data-cpvalue="95"
+                                                data-cpcolor="#c20000"></span>
+                                            <div class="review-point">9.5</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bp-text">
+                                    <h6><a href="#">This gaming laptop with a GTX 1660...</a></h6>
+                                    <ul>
+                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="bp-item">
+                                <div class="bp-loader">
+                                    <div class="loader-circle-wrap">
+                                        <div class="loader-circle">
+                                            <span class="circle-progress-1" data-cpid="id-2" data-cpvalue="85"
+                                                data-cpcolor="#c20000"></span>
+                                            <div class="review-point">8.5</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bp-text">
+                                    <h6><a href="#">This gaming laptop with a GTX 1660...</a></h6>
+                                    <ul>
+                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="bp-item">
+                                <div class="bp-loader">
+                                    <div class="loader-circle-wrap">
+                                        <div class="loader-circle">
+                                            <span class="circle-progress-1" data-cpid="id-3" data-cpvalue="80"
+                                                data-cpcolor="#c20000"></span>
+                                            <div class="review-point">8.0</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bp-text">
+                                    <h6><a href="#">This gaming laptop with a GTX 1660...</a></h6>
+                                    <ul>
+                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="bp-item">
+                                <div class="bp-loader">
+                                    <div class="loader-circle-wrap">
+                                        <div class="loader-circle">
+                                            <span class="circle-progress-1" data-cpid="id-4" data-cpvalue="75"
+                                                data-cpcolor="#c20000"></span>
+                                            <div class="review-point">7.5</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="bp-text">
+                                    <h6><a href="#">This gaming laptop with a GTX 1660...</a></h6>
+                                    <ul>
+                                        <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+                                        <li><i class="fa fa-comment-o"></i> 20</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery End -->
+
+    <!-- Footer Start -->
+ <footer class="footer-section">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="fa-logo">
+          <a href="#"><img src="Images/Logo.png" alt="Logo"></a>
+        </div>
+        <p>
+          Step into the gaming universe — explore news, reviews, and epic moments from your favorite titles.
+        </p>
+        <div class="fa-social">
+          <a href="#"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <!-- Editor's Choice -->
+      <div class="editor-choice">
+        <h5 class="section-title">Editor's Choice</h5>
+        <div class="ec-item">
+          <img src="Images/editor-1.jpg" alt="">
+          <div class="ec-text">
+            <h6><a href="#">A Monster Prom poster got hijacked for a Papa Roach concert...</a></h6>
+            <ul>
+              <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+              <li><i class="fa fa-comment-o"></i> 12</li>
+            </ul>
+          </div>
+        </div>
+        <div class="ec-item">
+          <img src="Images/editor-2.jpg" alt="">
+          <div class="ec-text">
+            <h6><a href="#">Facebook wants to read your thoughts with its augmented...</a></h6>
+            <ul>
+              <li><i class="fa fa-clock-o"></i> Aug 01, 2019</li>
+              <li><i class="fa fa-comment-o"></i> 12</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tags Cloud -->
+      <div class="tags-cloud">
+        <h5 class="section-title">Tags Cloud</h5>
+        <div class="tag-list">
+          <a href="#">Gaming</a>
+          <a href="#">Platform</a>
+          <a href="#">Playstation</a>
+          <a href="#">Hardware</a>
+          <a href="#">Reviews</a>
+          <a href="#">Simulation</a>
+          <a href="#">Strategy</a>
+          <a href="#">Scientific</a>
+          <a href="#">References</a>
+          <a href="#">Role-playing</a>
+          <a href="#">Adventure</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <div class="copyright-area">
+      <p>
+        &copy; <script>document.write(new Date().getFullYear());</script> All rights reserved |
+        Made with <i class="fa fa-heart"></i> by
+        <a href="./index.html" target="_blank">Game Faction X</a>
+      </p>
+      <div class="ca-links">
+        <a href="#">About</a>
+        <a href="#">Subscribe</a>
+        <a href="#">Contact</a>
+        <a href="#">Support</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <!-- Footer End -->
+
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.8/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/magnific-popup.js/1.2.0/jquery.magnific-popup.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-circle-progress/1.2.2/circle-progress.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/SlickNav/1.0.0/jquery.slicknav.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/6.7.0/swiper-bundle.min.js"></script>
+    <script src="./JS/app.js"></script>
+</body>
+</html>
